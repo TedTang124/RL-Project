@@ -1,0 +1,7 @@
+episode,epsilon,wins,draws,losses,win_rate,q_size,opponent_type
+1,0.999998,9,5,6,0.4500,8,curriculum
+100,0.999753,9,5,6,0.4500,666,curriculum
+200,0.999505,9,5,6,0.4500,672,curriculum
+300,0.999258,9,5,6,0.4500,672,curriculum
+400,0.999010,12,5,3,0.6000,1280,selfplay
+500,0.998762,5,8,7,0.2500,1449,selfplay
